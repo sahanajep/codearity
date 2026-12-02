@@ -7,3 +7,4 @@ __pycache__/
 node_modules/
 dist/
 PROJECT_STATUS.md
+.venv-1/
